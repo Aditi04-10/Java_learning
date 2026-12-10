@@ -14,8 +14,14 @@ public class exceptiontrycatch {
             int[] ar={1,2,3};
             System.out.println(ar[6]);
         }
-        catch(Exception e){
+        catch(ArrayIndexOutOfBoundsException e){
             System.out.println("EXCEPTION IN ARRAY");
+        }
+        catch(ArithmeticException e){
+            System.out.println("ARITHMATIC EXCEPTION");
+        }
+        finally {
+            System.out.println("Hello");
         }
     }
 }
